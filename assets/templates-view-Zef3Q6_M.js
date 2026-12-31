@@ -1,0 +1,1 @@
+import{j as e,e as r}from"./mantine-DtKpQK8X.js";import{P as s,T as t}from"./templates-grid-CSegCq1v.js";import"./react-BNt9_bfk.js";import"./index-CgNTlgPP.js";import"./use-templates-pACO7G2J.js";function x(){return e.jsxs(r,{children:[e.jsx(s,{}),e.jsx(t,{})]})}export{x as default};
